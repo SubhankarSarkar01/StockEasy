@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StockEasy - Add Stock</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <div class="logo-circle"></div> StockEasy
+    </div>
+    <nav>
+      <a href="#">Profile</a>
+      <a href="stock-list.html" class="active">Stock</a>
+      <a href="customer.html">Customer</a>
+      <a href="payment.html">Payment</a>
+      <a href="reports.html">Reports</a>
+      <a href="sales.html">Sales</a>
+      <a href="signin.html">Log Out</a>
+    </nav>
+  </header>
+
+  <!-- Content -->
+  <section class="container">
+    <div class="form-section">
+      <h1>StockEasy</h1>
+      <p>Now it is very easy to maintain stock.<br>Save your time and enjoy the day.</p>
+      <div style="margin-bottom: 1rem;">
+        <button type="button" class="btn" onclick="window.location.href='dashboard.html'"
+          style="background: #6c757d; display: inline-flex; align-items: center; gap: 0.5rem;">
+          <i class="fa fa-arrow-left"></i> Back to Dashboard
+        </button>
+      </div>
+      <h2>Add Medicine Record</h2>
+      <form>
+        <input type="text" name="batch_no" placeholder="Batch No" required>
+        <input type="text" id="stockName" name="name" placeholder="Med Name" required>
+        <input type="text" name="manufacturer" placeholder="Manf. Name" required>
+        <input type="date" name="manf_date" placeholder="Manf Date">
+        <input type="date" name="exp_date" placeholder="Exp Date">
+        <input type="number" name="buying_cost" placeholder="Buying Cost">
+        <input type="number" name="mrp" placeholder="MRP">
+        <input type="number" name="discount" placeholder="Discount Cost">
+        <input type="number" id="stockPrice" name="price" placeholder="Consumer Cost">
+        <select name="prescription">
+          <option>Prescription Needed?</option>
+          <option value="Y">Yes</option>
+          <option value="N">No</option>
+        </select>
+        <input type="text" name="seller_id" placeholder="Seller ID">
+        <input type="text" name="seller_name" placeholder="Seller Name">
+        <input type="text" name="category" placeholder="Category">
+        <input type="text" name="client_id" placeholder="Client ID">
+        <input type="date" name="entry_date" placeholder="Date of Entry">
+        <input type="date" name="dispatch_date" placeholder="Date of Dispatch">
+        <input type="number" id="stockQuantity" name="quantity" placeholder="Qty">
+        <input type="text" name="type" placeholder="Type of Medicine">
+        <textarea name="description" placeholder="Description"
+          style="width: 100%; margin-bottom: 1rem; padding: 10px; border: 1px solid #ddd; border-radius: 5px;"></textarea>
+        <button class="btn add">Save</button>
+      </form>
+    </div>
+
+    <!-- Right illustration -->
+    <div class="illustration">
+
+      <img src="assets/illustration.jpg" alt="Illustration">
+    </div>
+  </section>
+  <script src="script.js"></script>
+  <!-- Footer -->
+  <footer class="footer">
+    <h2 class="footer-logo">StockEasy</h2>
+
+    <ul class="footer-links">
+      <li><a href="#">About</a></li>
+      <li><a href="#">Services</a></li>
+      <li><a href="#">Press</a></li>
+      <li><a href="#">Careers</a></li>
+      <li><a href="#">FAQ</a></li>
+      <li><a href="#">Legal</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <h3 class="footer-subtitle">Stay in touch</h3>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-pinterest"></i></a>
+      <a href="#"><i class="fab fa-dribbble"></i></a>
+    </div>
+
+    <p class="footer-copy">© StockEasy. All Rights Reserved.</p>
+  </footer>
+</body>
+
+</html>
